@@ -2,6 +2,7 @@
   "name": "multi-universe",
   "version": "1.0.0",
   "description": "Multi Universe - App nativo ultra leve",
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "dev": "vite",

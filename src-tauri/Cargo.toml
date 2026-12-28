@@ -2,8 +2,8 @@
 name = "multi-universe"
 version = "1.0.0"
 description = "Multi Universe - App nativo ultra leve"
-authors = ["you"]
-license = ""
+authors = ["Guilherme Meloni"]
+license = "MIT"
 repository = ""
 edition = "2021"
 

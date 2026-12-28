@@ -956,7 +956,7 @@ Abra uma [Issue](https://github.com/guilherme-meloni/NeoVerse/issues) com:
 ```
 MIT License
 
-Copyright (c) 2024 NeoVerse Contributors
+Copyright (c) 2025 Guilherme Meloni
 
 É concedida permissão, gratuitamente, a qualquer pessoa que obtenha uma cópia
 deste software e arquivos de documentação associados (o "Software"), para lidar
@@ -977,7 +977,7 @@ OU DE OUTRA FORMA, DECORRENTE DE, FORA DE OU EM CONEXÃO COM O SOFTWARE OU O USO
 OU OUTRAS NEGOCIAÇÕES NO SOFTWARE.
 ```
 
-**Tradução simples:** Faça o que quiser. Use comercialmente. Modifique. Distribua. Sem restrições.
+**Tradução simples:** faça o que quiser — use comercialmente, modifique, distribua — mantendo o aviso de copyright e a licença nas cópias. Texto oficial no arquivo [LICENSE](LICENSE).
 
 ## 🚀 Quick Start (TL;DR)
 
